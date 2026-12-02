@@ -1,0 +1,19 @@
+{
+  "model": "bottle",
+  "images": 83,
+  "image_AUROC": 1.0,
+  "accuracy_at_auto_threshold": 1.0,
+  "defects_caught (recall)": "63/63",
+  "false_alarms": "0/20",
+  "per_type_correct": {
+    "broken_large": "20/20",
+    "broken_small": "22/22",
+    "contamination": "21/21",
+    "good": "20/20"
+  },
+  "avg_inference_ms": 168.8,
+  "device": "cpu",
+  "auto_threshold": 1.8947,
+  "best_threshold_on_test": 2.0405,
+  "balanced_accuracy_at_best_threshold": 1.0
+}

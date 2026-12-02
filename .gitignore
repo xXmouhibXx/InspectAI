@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+datasets/
+reports/*/*.png
+build/
+dist/
+*.spec
+*.pt
+.DS_Store

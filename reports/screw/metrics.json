@@ -1,0 +1,21 @@
+{
+  "model": "screw",
+  "images": 160,
+  "image_AUROC": 0.9486,
+  "accuracy_at_auto_threshold": 0.6625,
+  "defects_caught (recall)": "65/119",
+  "false_alarms": "0/41",
+  "per_type_correct": {
+    "good": "41/41",
+    "manipulated_front": "10/24",
+    "scratch_head": "11/24",
+    "scratch_neck": "22/25",
+    "thread_side": "7/23",
+    "thread_top": "15/23"
+  },
+  "avg_inference_ms": 166.8,
+  "device": "cpu",
+  "auto_threshold": 1.9868,
+  "best_threshold_on_test": 1.8845,
+  "balanced_accuracy_at_best_threshold": 0.8756
+}
